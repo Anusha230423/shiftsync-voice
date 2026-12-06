@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 
 const DEFAULT_API_BASE =
-  import.meta.env.VITE_API_BASE_URL || "http://localhost:8080";
+  import.meta.env.VITE_API_BASE_URL || "https://shiftsync-voice-backend-943416212574.asia-south1.run.app";
 
 const SAMPLE_HANDOFF =
   "Bay 4 ka scanner kharab hai, Ravi ko high priority assign karo. Kitchen la paneer stock kammiya irukku, evening shift ku order podunga.";
