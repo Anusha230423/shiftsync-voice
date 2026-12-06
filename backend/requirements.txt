@@ -1,8 +1,8 @@
-fastapi==0.115.6
-uvicorn[standard]==0.32.1
-pydantic==2.10.3
-python-dotenv==1.0.1
-google-genai==1.9.0
-google-adk==0.2.0
-google-cloud-firestore==2.19.0
-httpx==0.28.1
+fastapi
+uvicorn[standard]
+pydantic>=2.7.0
+python-dotenv
+google-genai
+google-adk
+google-cloud-firestore
+httpx
