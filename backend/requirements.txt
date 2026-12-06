@@ -6,3 +6,4 @@ google-genai
 google-adk
 google-cloud-firestore
 httpx
+opentelemetry-util-genai
